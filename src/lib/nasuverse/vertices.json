@@ -1300,19 +1300,19 @@
 		"type": "main"
 	},
 	{
+		"id": 136,
+		"title": "Fate/EXTRA Record",
+		"released": "2027-01",
+		"ended": "",
+		"medium": "Video Game",
+		"type": "main"
+	},
+	{
 		"id": 148,
 		"title": "Fate/kaleid liner Prisma☆Illya: FINALE",
 		"released": "2027",
 		"ended": "",
 		"medium": "Anime",
-		"type": "main"
-	},
-	{
-		"id": 136,
-		"title": "Fate/EXTRA Record",
-		"released": "TBA",
-		"ended": "",
-		"medium": "Video Game",
 		"type": "main"
 	},
 	{
